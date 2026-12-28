@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товар — VoltDrop</title>
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">Volt<span>Drop</span>.</a>
+
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="index.html#about">О нас</a>
+    </nav>
+
+    <a href="cart.html" class="cart-link">
+        Корзина <span class="cart-count">0</span>
+    </a>
+</header>
+
+<main class="product-page">
+
+    <div class="breadcrumbs">
+        <a href="index.html">Главная</a>
+        /
+        <a href="catalog.html">Каталог</a>
+        /
+        <span id="breadcrumb-name">Товар</span>
+    </div>
+
+    <section id="product-detail" class="product-detail">
+
+        <div class="detail-image">
+            <span id="detail-badge" class="detail-badge"></span>
+            <img id="detail-img" src="" alt="Товар">
+        </div>
+
+        <div class="detail-info">
+            <span id="detail-category" class="detail-category"></span>
+
+            <h1 id="detail-name">Загрузка товара...</h1>
+
+            <p id="detail-description" class="detail-description"></p>
+
+            <div class="detail-price">
+                <strong id="detail-price"></strong>
+                <del id="detail-old-price"></del>
+                <span id="detail-discount"></span>
+            </div>
+
+            <div class="quantity-control">
+                <span>Количество</span>
+
+                <div class="quantity-box">
+                    <button id="minus" type="button">−</button>
+                    <span id="quantity">1</span>
+                    <button id="plus" type="button">+</button>
+                </div>
+            </div>
+
+            <button id="add-to-cart" class="add-cart-button">
+                Добавить в корзину →
+            </button>
+
+            <div class="detail-benefits">
+                <div>
+                    <span>01</span>
+                    <p>Выгодные ежедневные скидки</p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <p>Большой выбор техники</p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <p>Удобное оформление заказа</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="specifications">
+        <span class="eyebrow">ПОДРОБНОСТИ</span>
+        <h2>Характеристики<span>.</span></h2>
+
+        <div id="spec-list" class="spec-list"></div>
+    </section>
+
+    <a href="catalog.html" class="back-link">← Вернуться в каталог</a>
+
+</main>
+
+<footer>
+    <a href="index.html" class="logo">Volt<span>Drop</span>.</a>
+    <p>Технологии становятся ближе.</p>
+    <p>© 2026 VoltDrop.</p>
+</footer>
+
+<script src="product.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>
