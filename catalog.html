@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — VoltDrop</title>
+    <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">Volt<span>Drop</span>.</a>
+
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="catalog.html" class="active">Каталог</a>
+        <a href="index.html#about">О нас</a>
+        <a href="index.html#contacts">Контакты</a>
+    </nav>
+
+    <a href="#products" class="header-button">Все товары ↗</a>
+</header>
+
+<main>
+
+    <section class="catalog-banner">
+        <span class="eyebrow">VOLT DROP / STORE</span>
+        <h1>Каталог <span>техники.</span></h1>
+        <p>Выбирай технику. Лови скидки. Покупай выгодно.</p>
+    </section>
+
+    <section class="catalog-section" id="products">
+
+        <div class="catalog-heading">
+            <div>
+                <span class="eyebrow">НАШ АССОРТИМЕНТ</span>
+                <h2>Все товары<span>.</span></h2>
+            </div>
+
+            <div class="search-sort">
+                <input type="text" id="search"
+                       placeholder="Поиск товаров...">
+
+                <select id="sort">
+                    <option value="default">По умолчанию</option>
+                    <option value="low">Сначала дешевле</option>
+                    <option value="high">Сначала дороже</option>
+                    <option value="discount">По размеру скидки</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="catalog-layout">
+
+            <aside class="filters">
+                <h3>Категории</h3>
+
+                <button class="filter active" data-category="all">Все товары</button>
+                <button class="filter" data-category="smartphones">Смартфоны</button>
+                <button class="filter" data-category="laptops">Ноутбуки</button>
+                <button class="filter" data-category="audio">Наушники и аудио</button>
+                <button class="filter" data-category="watches">Умные часы</button>
+                <button class="filter" data-category="accessories">Аксессуары</button>
+
+                <div class="filter-promo">
+                    <span>VOLT DROP DAILY SALE</span>
+                    <strong>15–50%</strong>
+                    <p>Скидки на товары дня</p>
+                </div>
+            </aside>
+
+            <div class="products-area">
+
+                <div class="products-info">
+                    <span id="product-count">12 товаров</span>
+                    <span>Выгодные предложения VoltDrop</span>
+                </div>
+
+                <div class="products" id="product-list">
+
+                    <!-- ТОВАРЫ ДНЯ -->
+
+                    <article class="product-card"
+                        data-product-id="smartphone-pro"
+                        data-base-price="59990"
+                        data-category="smartphones">
+                        <div class="product-image">
+                            <span class="daily-label">ТОВАР ДНЯ</span>
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500" alt="Smartphone Pro">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Смартфоны</span>
+                            <h3>Smartphone Pro</h3>
+                            <p>256 GB / Blue</p>
+                            <div class="price">
+                                <strong>59 990 ₽</strong>
+                                <del>59 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="laptop-air"
+                        data-base-price="69990"
+                        data-category="laptops">
+                        <div class="product-image">
+                            <span class="daily-label">ТОВАР ДНЯ</span>
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500" alt="Laptop Air">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Ноутбуки</span>
+                            <h3>Laptop Air</h3>
+                            <p>16 GB RAM / 512 GB</p>
+                            <div class="price">
+                                <strong>69 990 ₽</strong>
+                                <del>69 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="headphones-max"
+                        data-base-price="7990"
+                        data-category="audio">
+                        <div class="product-image">
+                            <span class="daily-label">ТОВАР ДНЯ</span>
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones Max">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Аудио</span>
+                            <h3>Headphones Max</h3>
+                            <p>Wireless / Noise Cancel</p>
+                            <div class="price">
+                                <strong>7 990 ₽</strong>
+                                <del>7 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="smart-watch"
+                        data-base-price="5990"
+                        data-category="watches">
+                        <div class="product-image">
+                            <span class="daily-label">ТОВАР ДНЯ</span>
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Smart Watch">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Умные часы</span>
+                            <h3>Smart Watch</h3>
+                            <p>Fitness / Bluetooth</p>
+                            <div class="price">
+                                <strong>5 990 ₽</strong>
+                                <del>5 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <!-- ОБЫЧНЫЕ ТОВАРЫ -->
+
+                    <article class="product-card"
+                        data-product-id="smartphone-lite"
+                        data-base-price="39990"
+                        data-category="smartphones">
+                        <div class="product-image">
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="Smartphone Lite">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Смартфоны</span>
+                            <h3>Smartphone Lite</h3>
+                            <p>128 GB / Black</p>
+                            <div class="price">
+                                <strong>39 990 ₽</strong>
+                                <del>39 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="smartphone-ultra"
+                        data-base-price="74990"
+                        data-category="smartphones">
+                        <div class="product-image">
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500" alt="Smartphone Ultra">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Смартфоны</span>
+                            <h3>Smartphone Ultra</h3>
+                            <p>512 GB / Silver</p>
+                            <div class="price">
+                                <strong>74 990 ₽</strong>
+                                <del>74 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="laptop-pro"
+                        data-base-price="89990"
+                        data-category="laptops">
+                        <div class="product-image">
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=500" alt="Laptop Pro">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Ноутбуки</span>
+                            <h3>Laptop Pro</h3>
+                            <p>32 GB RAM / 1 TB</p>
+                            <div class="price">
+                                <strong>89 990 ₽</strong>
+                                <del>89 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="laptop-basic"
+                        data-base-price="54990"
+                        data-category="laptops">
+                        <div class="product-image">
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500" alt="Laptop Basic">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Ноутбуки</span>
+                            <h3>Laptop Basic</h3>
+                            <p>8 GB RAM / 256 GB</p>
+                            <div class="price">
+                                <strong>54 990 ₽</strong>
+                                <del>54 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="air-buds"
+                        data-base-price="4990"
+                        data-category="audio">
+                        <div class="product-image">
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=500" alt="Air Buds">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Аудио</span>
+                            <h3>Air Buds</h3>
+                            <p>Bluetooth / White</p>
+                            <div class="price">
+                                <strong>4 990 ₽</strong>
+                                <del>4 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="watch-sport"
+                        data-base-price="8990"
+                        data-category="watches">
+                        <div class="product-image">
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=500" alt="Watch Sport">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Умные часы</span>
+                            <h3>Watch Sport</h3>
+                            <p>Sport / GPS</p>
+                            <div class="price">
+                                <strong>8 990 ₽</strong>
+                                <del>8 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="wireless-charger"
+                        data-base-price="2990"
+                        data-category="accessories">
+                        <div class="product-image">
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1609592806596-b43bada5e1a1?w=500" alt="Wireless Charger">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Аксессуары</span>
+                            <h3>Wireless Charger</h3>
+                            <p>Fast Charging</p>
+                            <div class="price">
+                                <strong>2 990 ₽</strong>
+                                <del>2 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                        data-product-id="tech-case"
+                        data-base-price="1990"
+                        data-category="accessories">
+                        <div class="product-image">
+                            <span class="discount-tag">...</span>
+                            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500" alt="Tech Case">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Аксессуары</span>
+                            <h3>Tech Case</h3>
+                            <p>Protective / Blue</p>
+                            <div class="price">
+                                <strong>1 990 ₽</strong>
+                                <del>1 990 ₽</del>
+                            </div>
+                            <button class="buy-button">Купить →</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="empty-message" id="empty-message">
+                    По вашему запросу ничего не найдено.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer id="contacts">
+    <a href="index.html" class="logo">Volt<span>Drop</span>.</a>
+    <p>Технологии становятся ближе.</p>
+    <p>© 2026 VoltDrop. Все права защищены.</p>
+</footer>
+
+<script src="discounts.js"></script>
+<script src="catalog.js"></script>
+
+</body>
+</html>
